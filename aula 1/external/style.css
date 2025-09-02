@@ -1,0 +1,19 @@
+body {
+    background-color: bisque;
+}
+h1 {
+    color: red;
+}
+nav > h1 {
+    color: green;
+}
+
+.squre {
+    width: 100px;
+    height: 100px;
+    background-color: black;
+}
+
+#id {
+    background-color: purple;
+}
